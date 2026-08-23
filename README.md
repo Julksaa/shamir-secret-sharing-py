@@ -1,2 +1,3 @@
-# shamir-secret-sharing-py
-Shamir's (k, n) threshold Secret Sharing scheme implementation in finite fields.
+# Shamir Secret Sharing
+
+Threshold cryptography scheme to split private keys among multiple custodians.
